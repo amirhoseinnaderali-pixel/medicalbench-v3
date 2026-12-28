@@ -5,6 +5,7 @@ An exploratory research benchmark of publicly available medical-imaging models. 
 ## Contents
 
 - `notebooks/MedicalBench_v3.ipynb` — benchmark notebook. It expects internet access and substantial temporary storage (about 10 GB) to retrieve public datasets and model weights; downloads are checked against SHA-256 digests.
+- `notebooks/MedicalBench_5_Kaggle.ipynb` — MedicalBench 5 Kaggle research notebook. It expects internet access and preferably a GPU; a full run needs about 15–20 GB of free storage and has not been tested end-to-end on Kaggle. Use only the specified public data; do not upload hospital images or identifiable records, and do not use results for clinical decisions.
 - `results/full-run/` — supplied full-run metrics, predictions, per-task outputs, manifests, source references, status, and mask artifacts. See its `README.txt` for the original evaluation caveats.
 - `results/train-only-demo/` — a separate 100-sample **training-only** demonstration. Its metrics are not test or generalization results and must not be compared with the full-run results.
 
