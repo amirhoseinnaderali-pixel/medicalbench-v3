@@ -1,0 +1,7 @@
+task,split,model,method,n,accuracy,macro_f1,loss,ms_image,gpu_MiB,device,group
+chest,test_subset,lxyuan/vit-xray-pneumonia-classification,flip,100,0.99,0.9899989998999901,0.05644262449725865,403.9080591300001,,cpu,all
+chest,test_subset,ensemble,temperature,80,0.975,0.975,0.0741521611470832,356.46096766000034,,cpu,held
+brain,test_subset,gechim/cvt-13-brain-tumor-classifier,flip,100,0.97,0.9699639471173085,0.17823476377861242,109.9213376800003,,cpu,all
+brain,test_subset,Hemg/Brain-Tumor-Classification,original_holdout,80,0.9625,0.9624295259725298,0.15520017348416465,143.5010150000005,,cpu,held
+bone,fracatlas_mixed,prithivMLmods/Bone-Fracture-Detection,original,100,0.55,0.5248653785239151,1.725053544882452,205.00542419000115,,cpu,all
+bone,fracatlas_mixed,prithivMLmods/Bone-Fracture-Detection,original_holdout,80,0.525,0.4933333333333333,1.8020627027046845,205.00542419000115,,cpu,held

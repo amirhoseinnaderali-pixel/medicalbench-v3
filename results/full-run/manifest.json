@@ -1,0 +1,44 @@
+{
+  "revisions": {
+    "Jesteban247/mobilevit_small-brain_tumor": "06857393af794dde8957c8716c880183faaad37f",
+    "gechim/cvt-13-brain-tumor-classifier": "d0d7aef5a09c053717b34cb1845f1e62e3d7cf55",
+    "gechim/cvt-21-brain-tumor-classifier": "5c639504de739c799e08c6e30aeaa8fb44b1b949",
+    "Hemg/Brain-Tumor-Classification": "4b71d94edf9803761d24020936eef6d4deac15ab",
+    "krishna-exe/brain-tumor-classification": "5bdcb7c42286060c741c29d00b146b48a4c02146",
+    "gulsmyigit/convnext-base-224-22k-finetuned-Brain-Tumor-Classification": "8b703460fe739ea025d5539f48c1ca334ff1ac64",
+    "saketsarin/vit-base-patch16-224-in21k_brain_tumor_diagnosis": "bdba8c84cfa1f25a87d0c6635c21e09fe95697c5",
+    "lxyuan/vit-xray-pneumonia-classification": "2187224687021e1dac2d850bb18e40b8a6f7bf7b",
+    "dima806/chest_xray_pneumonia_detection": "88ed5e734541f070860c5c0f5680bcbaa8b68908",
+    "Hemg/bone-fracture-detection-using-x-rays": "f80279398ee228f7205fd0f894e763f6b1980977",
+    "prithivMLmods/Bone-Fracture-Detection": "7ccaf775b87236a613265389e05c3f360f1215db"
+  },
+  "datasets": {
+    "chest.parquet": "hf-vision/chest-xray-pneumonia/resolve/c1a67c18df1a52ec332ffc00418f4eaa61a9f2bc/data/test-00000-of-00001.parquet",
+    "bone.parquet": "https://api.kaggle.com/v1/datasets/download/ornob22/fracatlas-musculoskeletal-fracture-x-ray-dataset"
+  },
+  "brain": [
+    "BJyotibrat/Masoud-Nickparvar-Brain-Tumor-MRI-Dataset",
+    "7fd75bb9f391c337eab8fab1ffdb5821e7223b23"
+  ],
+  "N": 100,
+  "methods": 2,
+  "device": "cpu",
+  "batch": 8,
+  "torch": "2.16.0+cpu",
+  "labels": {
+    "brain": [
+      "glioma",
+      "meningioma",
+      "notumor",
+      "pituitary"
+    ],
+    "chest": [
+      "normal",
+      "pneumonia"
+    ],
+    "bone": [
+      "fractured",
+      "notfractured"
+    ]
+  }
+}

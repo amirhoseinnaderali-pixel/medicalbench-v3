@@ -1,0 +1,42 @@
+{
+  "urls": {
+    "frac.zip": "https://api.kaggle.com/v1/datasets/download/ornob22/fracatlas-musculoskeletal-fracture-x-ray-dataset",
+    "mura.zip": "https://api.kaggle.com/v1/datasets/download/cjinny/mura-v11",
+    "kn.zip": "https://api.kaggle.com/v1/datasets/download/shashwatwork/knee-osteoarthritis-dataset-with-severity",
+    "knee.zip": "https://huggingface.co/datasets/george-ai-hub/osteoarthritis-severity-models/resolve/aa8ec6a2310ed883c1580f7ac43165dad445d3b2/osteoarthritis-models.zip",
+    "mura_mobilenetv2_best.pth": "https://raw.githubusercontent.com/avijeetpal/Xray-Abnormality-Detection-MURA/HEAD/mobilenetv2_best.pth",
+    "mura_best_mobilenetv3_mura.pth": "https://raw.githubusercontent.com/avijeetpal/Xray-Abnormality-Detection-MURA/HEAD/best_mobilenetv3_mura.pth",
+    "hip.zip": "https://api.kaggle.com/v1/datasets/download/vathsalag123/hip-fracture",
+    "model_weights.h5": "https://raw.githubusercontent.com/Samu2304/pelvic_fracture_detection/HEAD/model_weights.h5",
+    "head.tar": "https://huggingface.co/datasets/ianpan/rsna-intracranial-hemorrhage-16bit-png/resolve/c40c72b1c01479e2ef08cfd2bf68014960dbadc9/images.tar",
+    "slices.csv": "https://huggingface.co/datasets/ianpan/rsna-intracranial-hemorrhage-16bit-png/resolve/c40c72b1c01479e2ef08cfd2bf68014960dbadc9/slice_labels.csv",
+    "rescale.csv": "https://huggingface.co/datasets/ianpan/rsna-intracranial-hemorrhage-16bit-png/resolve/c40c72b1c01479e2ef08cfd2bf68014960dbadc9/rescale_values.csv",
+    "head.safetensors": "https://huggingface.co/ianpan/ct-head-hemorrhage-detection/resolve/21d5a897c690ecd5da75fca444cbf0c73646a1dc/classifier/model.safetensors",
+    "seg/cspine_model.json": "https://huggingface.co/ianpan/ct-cspine-segmentation/resolve/73146d8c8ca7c7f181575ddb2e3f9099d2daa54d/cspine_model.json",
+    "seg/weights/fold0.safetensors": "https://huggingface.co/ianpan/ct-cspine-segmentation/resolve/73146d8c8ca7c7f181575ddb2e3f9099d2daa54d/weights/fold0.safetensors",
+    "skp-0.1.0-py3-none-any.whl": "https://huggingface.co/ianpan/ct-cspine-fracture-classifier/resolve/78874f5b839e2d774d568743e9178b8c1987c275/python/skp-0.1.0-py3-none-any.whl",
+    "1.2.826.0.1.3680043.10001.npz": "https://api.kaggle.com/v1/datasets/download/jirkaborovec/cervical-spine-fracture-detection-npz-3d-volumes",
+    "1.2.826.0.1.3680043.10005.npz": "https://api.kaggle.com/v1/datasets/download/jirkaborovec/cervical-spine-fracture-detection-npz-3d-volumes",
+    "1.2.826.0.1.3680043.10014.npz": "https://api.kaggle.com/v1/datasets/download/jirkaborovec/cervical-spine-fracture-detection-npz-3d-volumes"
+  },
+  "sha256": {
+    "mura.zip": "d95a96e1e8a4d035ae8f326d1e7498ff69fefa15c1bb072521cf596d542f2588",
+    "kn.zip": "9224efa3346c05b8cf5092cc82d847aadfb457c84dedbc3179fcf7aa7f740421",
+    "knee.zip": "0489262c0548f80dde3649c513d3765ebe100ae4091c6c51db800841c3fddf8d",
+    "hip.zip": "5e3205ea48136ecec4afc063d5df608f86277a3c79531e4c4c0bd94749fffa5f",
+    "head.tar": "5404fc8fbd15e43ade70c1c2dfc2698639ad7f0b056c958640990dcb96fff505",
+    "slices.csv": "72885546ba8f55fb9b6d5bb5fcae8332692a689c7fde07290ef7102667eed61e",
+    "rescale.csv": "ca1d0d583ed6a41d699127d78c6c42540d8477ef84a958107c6856a49d3096b2",
+    "head.safetensors": "525b5fc1731dab82fcdb1eb878570f4cf4b0fed483e307bc65e312a4d91c1489",
+    "model_weights.h5": "0d339a600f4cb2c4a26bf09c5e91e6de947be3b9dcc4f1a8382b45009891ff2d",
+    "seg/cspine_model.json": "10beec8ce847122874aa5a345cd62ccebad21242d01efaed8b30b7b112ae1e2d",
+    "seg/weights/fold0.safetensors": "516b25fa004a7b1d7548d623e819bff137854316bdcda1eb13dcd98415b47ab2",
+    "1.2.826.0.1.3680043.10005.npz": "e3823bc24b2cf6364d73a0184ba89ca03c75a8b4c99e3cb1bbac782766292265",
+    "1.2.826.0.1.3680043.10001.npz": "124b307e0fa53d104d51c6b112e75231568031c1d5e3a53f021b0c318feee5d9",
+    "1.2.826.0.1.3680043.10014.npz": "733c7c48531e1e663205bca5a4d85f34cc6bf2b6d41291284ab77a204306e330",
+    "mura_best_mobilenetv3_mura.pth": "e2318aed8ee064e9088a6a1403471e1e276f564a86d0479611353827da7f2ddf",
+    "mura_mobilenetv2_best.pth": "d23b09b167a653b1b2753286c5bfa2feadabf059a6e509c0978e4ccd56adc545",
+    "skp-0.1.0-py3-none-any.whl": "c9f4dff8a650ad23b96e18d6f314b6bd312d2c50eb6718ad6be40212615a4062",
+    "frac.zip": "9db1af2f688f11f98ca06c813a7a70dfdbf1d944a5e5bc00f560666c92548a79"
+  }
+}

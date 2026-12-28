@@ -1,0 +1,12 @@
+task,split,model,method,n,accuracy,macro_f1,loss,ms_image,gpu_MiB,device
+bone,train_demo,Hemg/bone-fracture-detection-using-x-rays,original,100,1.0,1.0,0.0042841506976785,189.83130366999944,,cpu
+bone,train_demo,Hemg/bone-fracture-detection-using-x-rays,flip,100,1.0,1.0,0.0129010075708712,388.62608787000113,,cpu
+bone,train_demo,prithivMLmods/Bone-Fracture-Detection,original,100,0.86,0.86,0.3088807263248405,173.02389207000033,,cpu
+bone,train_demo,prithivMLmods/Bone-Fracture-Detection,flip,100,0.78,0.7796474358974359,0.4001344178065713,352.230608079999,,cpu
+bone,train_demo,ensemble,soft,100,1.0,1.0,0.1284051358865263,362.8551957399998,,cpu
+bone,train_demo,ensemble,soft_holdout,80,1.0,1.0,0.1362064999307737,362.8551957399998,,cpu
+bone,train_demo,ensemble,weighted,80,1.0,1.0,0.1200928623566594,362.8551957399998,,cpu
+bone,train_demo,ensemble,temperature,80,1.0,1.0,0.0490901791409875,362.8551957399998,,cpu
+bone,train_demo,ensemble,adaptive,80,1.0,1.0,0.0945855382600982,362.8551957399998,,cpu
+bone,train_demo,Hemg/bone-fracture-detection-using-x-rays,original_holdout,80,1.0,1.0,0.0041860481657231,189.83130366999944,,cpu
+bone,train_demo,prithivMLmods/Bone-Fracture-Detection,original_holdout,80,0.8375,0.8374746054070948,0.3309407188538288,173.02389207000033,,cpu
